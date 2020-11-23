@@ -14,3 +14,4 @@ This the current Plan of the Project:
 ### Wishlist
 * Support of EXIF direction in scanner
 * Dark Mode
+* More Documentation
